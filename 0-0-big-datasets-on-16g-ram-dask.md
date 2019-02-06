@@ -6,3 +6,16 @@ https://www.kaggle.com/puneetgrover/speed-up-your-algorithms-dask
 
 
 https://www.kaggle.com/h4pzzz/eda-using-dask
+
+
+https://www.kaggle.com/pnprabakaran/ny-city-taxi-fare-exploration-with-dask-and-dxgb
+
+https://www.kaggle.com/alucaria/using-dask-for-large-files-and-some-figures
+
+
+https://www.kaggle.com/zapzzz/fun-with-dask
+
+http://davisig.org/blog/2018/01/17/KaggleGroceryPart1
+https://github.com/abbiepopa/kaggle_grocery/tree/master/scripts
+
+https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88aec33b7
