@@ -1,5 +1,7 @@
 https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask
 
+https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
+
 https://www.kaggle.com/lilisun/sample-dask  
 
 https://www.kaggle.com/puneetgrover/speed-up-your-algorithms-dask
@@ -22,3 +24,8 @@ https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88
 
 
 https://dask-ml.readthedocs.io/en/latest/xgboost.html
+
+http://matthewrocklin.com/blog/work/2017/03/28/dask-xgboost
+
+http://www.xavierdupre.fr/blog/2016-02-21_nojs.html
+
