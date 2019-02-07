@@ -5,7 +5,7 @@ https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
 https://www.kaggle.com/lilisun/sample-dask  
 
 https://www.kaggle.com/puneetgrover/speed-up-your-algorithms-dask
-
+   PyTorch  Numba  Parallelization  Dask
 
 https://www.kaggle.com/h4pzzz/eda-using-dask
 
