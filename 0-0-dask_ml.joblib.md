@@ -1,5 +1,7 @@
 http://ml.dask.org/
 
+https://github.com/dask/dask-examples/tree/master/machine-learning   
+
 import dask_ml.joblib
 from sklearn.externals import joblib
 client = Client()
