@@ -13,7 +13,7 @@ https://www.kaggle.com/pnprabakaran/ny-city-taxi-fare-exploration-with-dask-and-
 
 https://www.kaggle.com/alucaria/using-dask-for-large-files-and-some-figures
 
-* good : use class
+* good : use class   
 https://www.kaggle.com/zapzzz/fun-with-dask
 
 
