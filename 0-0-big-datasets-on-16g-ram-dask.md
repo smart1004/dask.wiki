@@ -12,8 +12,13 @@ https://towardsdatascience.com/how-i-learned-to-love-parallelized-applies-with-p
   > https://github.com/ernestk-git/kaggle-time-series-forecast/blob/master/cnn_timeseries.ipynb
 
 
--------
 https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask
+
+-------
+
+https://ernestk-git.github.io/
+
+
 
 https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
 
