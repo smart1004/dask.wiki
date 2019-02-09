@@ -7,7 +7,12 @@ https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-
 HPO on Dask Cluster using Grid Search  
   > https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-2-af14a1ac1b25     
 
+* parallelized-applies-with-python-pandas-dask-and-numba   
+https://towardsdatascience.com/how-i-learned-to-love-parallelized-applies-with-python-pandas-dask-and-numba-f06b0b367138   
 
+
+
+-------
 https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask
 
 https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
