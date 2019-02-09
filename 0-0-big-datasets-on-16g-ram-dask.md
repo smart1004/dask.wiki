@@ -2,6 +2,9 @@
 * parallelizing-feature-engineering-with-dask   
 https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88aec33b7   
 
+* istributed-data-pre-processing-using-dask-amazon-ecs   
+https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-1-a6108c728cc4   
+
 https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask
 
 https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
