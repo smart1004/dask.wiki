@@ -1,3 +1,7 @@
+
+* parallelizing-feature-engineering-with-dask   
+https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88aec33b7   
+
 https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask
 
 https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
@@ -21,7 +25,7 @@ https://www.kaggle.com/zapzzz/fun-with-dask
 http://davisig.org/blog/2018/01/17/KaggleGroceryPart1
 https://github.com/abbiepopa/kaggle_grocery/tree/master/scripts
 
-https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88aec33b7
+
 
 
 https://dask-ml.readthedocs.io/en/latest/xgboost.html
