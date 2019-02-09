@@ -14,13 +14,16 @@ https://towardsdatascience.com/how-i-learned-to-love-parallelized-applies-with-p
 
 https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask
 
--------
-
 https://ernestk-git.github.io/
 * https://medium.com/@ernestk.social  
   > Speed Up Your Algorithms Part 3 — Parallel-ization  
   > Speed Up your Algorithms Part 2— Numba  
   > Speed Up your Algorithms Part 1 — PyTorch  
+
+
+-------
+
+
 
 https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
 
