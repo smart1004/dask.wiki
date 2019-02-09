@@ -9,7 +9,7 @@ HPO on Dask Cluster using Grid Search
 
 * parallelized-applies-with-python-pandas-dask-and-numba   
 https://towardsdatascience.com/how-i-learned-to-love-parallelized-applies-with-python-pandas-dask-and-numba-f06b0b367138   
-
+  > https://github.com/ernestk-git/kaggle-time-series-forecast/blob/master/cnn_timeseries.ipynb
 
 
 -------
