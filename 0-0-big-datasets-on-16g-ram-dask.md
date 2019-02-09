@@ -22,7 +22,7 @@ https://ernestk-git.github.io/
 
 
 -------
-
+https://course.fast.ai/
 
 
 https://www.kaggle.com/yuliagm/talkingdata-eda-plus-time-patterns
