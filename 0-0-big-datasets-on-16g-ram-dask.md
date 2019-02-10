@@ -1,4 +1,7 @@
 
+* how-to-learn-from-bigdata-files-on-low-memory-incremental-learning   
+https://towardsdatascience.com/how-to-learn-from-bigdata-files-on-low-memory-incremental-learning-d377282d38ff   
+
 * distributed-data-pre-processing-using-dask-amazon-ecs   
 https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-1-a6108c728cc4   
 hyperparameters optimization (HPO) on Dask Cluster using Grid Search  
@@ -54,4 +57,8 @@ https://dask-ml.readthedocs.io/en/latest/xgboost.html
 http://matthewrocklin.com/blog/work/2017/03/28/dask-xgboost
 
 http://www.xavierdupre.fr/blog/2016-02-21_nojs.html
+
+* data-visualization-with-bokeh   
+https://towardsdatascience.com/data-visualization-with-bokeh-in-python-part-iii-a-complete-dashboard-dc6a86aa6e23  
+
 
