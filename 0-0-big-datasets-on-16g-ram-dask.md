@@ -2,6 +2,8 @@
 * how-to-learn-from-bigdata-files-on-low-memory-incremental-learning   
 https://towardsdatascience.com/how-to-learn-from-bigdata-files-on-low-memory-incremental-learning-d377282d38ff   
 
+* https://www.kaggle.com/pnprabakaran/ny-city-taxi-fare-exploration-with-dask-and-dxgb
+
 * distributed-data-pre-processing-using-dask-amazon-ecs   
 https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-1-a6108c728cc4   
 hyperparameters optimization (HPO) on Dask Cluster using Grid Search  
