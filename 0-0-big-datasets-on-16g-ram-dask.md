@@ -1,7 +1,7 @@
 
 * distributed-data-pre-processing-using-dask-amazon-ecs   
 https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-1-a6108c728cc4   
-HPO on Dask Cluster using Grid Search  
+hyperparameters optimization (HPO) on Dask Cluster using Grid Search  
   > https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-2-af14a1ac1b25     
 
 * parallelized-applies-with-python-pandas-dask-and-numba   
