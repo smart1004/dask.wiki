@@ -1,8 +1,17 @@
 pipeline dask  
 * pipeline 예제   
+ > http://ml.dask.org/hyper-parameter-search.html   
+
+https://examples.dask.org/machine-learning/scale-scikit-learn.html
+
+* Automate Machine Learning with TPOT   
+https://examples.dask.org/machine-learning/tpot.html   
+
+http://blaze.pydata.org/blog/2015/10/19/dask-learn/
+
 https://dask-ml.readthedocs.io/en/latest/hyper-parameter-search.html   
 
-http://ml.dask.org/hyper-parameter-search.html   
+
  
 Pipelines and Composite Estimators   
 https://dask-ml.readthedocs.io/en/latest/compose.html   
