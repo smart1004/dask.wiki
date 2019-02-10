@@ -6,6 +6,8 @@ https://examples.dask.org/machine-learning/scale-scikit-learn.html
 
 * Automate Machine Learning with TPOT   
 https://examples.dask.org/machine-learning/tpot.html   
+https://github.com/EpistasisLab/tpot/blob/master/tutorials/Portuguese%20Bank%20Marketing/Portuguese%20Bank%20Marketing%20Stratergy.ipynb
+
 
 http://blaze.pydata.org/blog/2015/10/19/dask-learn/
 
