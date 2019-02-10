@@ -61,5 +61,8 @@ http://www.xavierdupre.fr/blog/2016-02-21_nojs.html
 * data-visualization-with-bokeh   
 https://towardsdatascience.com/data-visualization-with-bokeh-in-python-part-iii-a-complete-dashboard-dc6a86aa6e23  
 
-
 https://www.kaggle.com/ashishpatel26/how-to-handle-this-big-dataset-dask-vs-pandas
+
+* 3d-image-analysis-using-dask   
+https://www.kaggle.com/kmader/3d-image-analysis-using-dask  
+
