@@ -1,7 +1,4 @@
 
-* parallelizing-feature-engineering-with-dask   
-https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88aec33b7   
-
 * distributed-data-pre-processing-using-dask-amazon-ecs   
 https://towardsdatascience.com/serverless-distributed-data-pre-processing-using-dask-amazon-ecs-and-python-part-1-a6108c728cc4   
 HPO on Dask Cluster using Grid Search  
@@ -19,6 +16,9 @@ https://ernestk-git.github.io/
   > Speed Up Your Algorithms Part 3 — Parallel-ization  
   > Speed Up your Algorithms Part 2— Numba  
   > Speed Up your Algorithms Part 1 — PyTorch  
+
+* parallelizing-feature-engineering-with-dask : Featuretools    
+https://towardsdatascience.com/parallelizing-feature-engineering-with-dask-3db88aec33b7   
 
 
 -------
