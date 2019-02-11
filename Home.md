@@ -3,7 +3,8 @@ Welcome to the dask wiki!
 대용량 전처리와 pipeline을 잘 만드는 것이다.
 손쉽게...사용하기 쉽게..
 
-https://dask.org/  
+https://dask.org/    
+http://docs.dask.org/en/latest/   
 
 https://github.com/saramahar6/metrics-visualizer
 
