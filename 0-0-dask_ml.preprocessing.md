@@ -2,4 +2,6 @@
 
 a) Preprocessing:
 
-dask_ml.preprocessing contains some of the functions from sklearn like RobustScalar, StandardScalar, LabelEncoder, OneHotEncoder, PolynomialFeatures etc., and some of its own such as Categorizer, DummyEncoder, OrdinalEncoder etc.
+dask_ml.preprocessing contains some of the functions 
+from sklearn like RobustScalar, StandardScalar, LabelEncoder, OneHotEncoder, PolynomialFeatures etc., 
+and some of its own such as Categorizer, DummyEncoder, OrdinalEncoder etc.
