@@ -1,4 +1,7 @@
 Welcome to the dask wiki!  
+지금 가장 시급한 것은 
+대용량 전처리와 pipeline을 잘 만드는 것이다.
+손쉽게...사용하기 쉽게..
 
 https://dask.org/  
 
