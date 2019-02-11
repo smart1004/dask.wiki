@@ -1,5 +1,9 @@
 우리의 전처리는 얘네들을 지원해야 한다.
 
+https://ml.dask.org/preprocessing.html   
+
+* transformers  
+
 a) Preprocessing:
 
 dask_ml.preprocessing contains some of the functions 
