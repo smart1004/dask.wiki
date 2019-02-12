@@ -6,3 +6,6 @@ https://bcho.tistory.com/1301
 그러나 여러 연구와 경험을 참고해보면, 머신러닝 시스템에서 머신러닝 모델이 차지하는 비중은 전체의 5% 에 불과하다.
 
 출처: https://bcho.tistory.com/1301 [조대협의 블로그]
+
+* 파이프라인 프로세스 : 출처 구글
+https://www.facebook.com/gcp/videos/766079863573416/
