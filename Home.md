@@ -1,4 +1,8 @@
-Welcome to the dask wiki!  
+Welcome to the dask wiki! 
+* '데이터 넣으면 인텔리전스 반환'··· '머신러닝 파이프라인'의 이해
+http://www.ciokorea.com/news/39248#csidxbf8ee5b009bbb92a3632bb4ddf53091  
+
+
 지금 가장 시급한 것은 
 대용량 전처리와 pipeline을 잘 만드는 것이다.
 손쉽게...사용하기 쉽게..
